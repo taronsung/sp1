@@ -19,4 +19,4 @@ tokio = { workspace = true }
 tracing = { workspace = true }
 
 [build-dependencies]
-sp1-build = { workspace = true }
+zkevm-c-build = { path = "../../c-build" }
